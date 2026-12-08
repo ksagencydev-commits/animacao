@@ -1,0 +1,15 @@
+{
+  "name":"a-ultima-musica",
+  "private":true,
+  "type":"module",
+  "scripts":{
+    "dev":"node engine/server.mjs",
+    "preview":"node engine/server.mjs",
+    "render:scene":"node engine/render.mjs scene",
+    "render:all":"node engine/render.mjs all",
+    "render:draft":"node engine/render.mjs draft",
+    "render:final":"node engine/render.mjs final",
+    "audio:merge":"node engine/audio/merge.mjs"
+  },
+  "dependencies":{"gsap":"3.13.0","playwright-core":"1.49.1","three":"0.169.0"}
+}

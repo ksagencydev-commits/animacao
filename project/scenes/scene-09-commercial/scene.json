@@ -1,0 +1,16 @@
+{
+  "id": "09",
+  "slug": "scene-09-commercial",
+  "title": "Apresentação comercial",
+  "startFrame": 1170,
+  "frames": 180,
+  "beats": [
+    0,
+    1,
+    2.5,
+    4,
+    6
+  ],
+  "stage": "studio",
+  "warm": 0
+}

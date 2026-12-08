@@ -1,0 +1,17 @@
+{
+  "id": "06",
+  "slug": "scene-06-product",
+  "title": "A revelação do produto",
+  "startFrame": 690,
+  "frames": 150,
+  "beats": [
+    0,
+    1,
+    1.7,
+    3.5,
+    4.3,
+    5
+  ],
+  "stage": "room",
+  "warm": 0.12
+}

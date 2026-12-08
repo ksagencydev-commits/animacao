@@ -1,0 +1,17 @@
+{
+  "id": "05",
+  "slug": "scene-05-discovery",
+  "title": "A descoberta",
+  "startFrame": 540,
+  "frames": 150,
+  "beats": [
+    0,
+    1,
+    2.5,
+    3.3,
+    4.3,
+    5
+  ],
+  "stage": "room",
+  "warm": 0.09
+}

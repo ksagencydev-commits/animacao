@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Última Música · Painel de pré-visualização</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+<main>
+<section id="stage" aria-label="Composição vertical">
+  <div id="frame"></div><div id="vignette"></div><div id="wash"></div><div id="wipe"></div>
+  <div id="hook">ESSE É JOÃO</div><div id="specs"></div><div id="cta"></div><div id="caption"></div>
+</section>
+<section id="panel">
+<header><p>PAINEL DE PRÉ-VISUALIZAÇÃO</p><h1>A Última Música</h1><span id="timecode">00:00 · F0000</span></header>
+<label>Cena <select id="scene"><option value="">Filme completo</option></select></label>
+<input id="seek" type="range" min="0" value="0" step="1" aria-label="Frame">
+<div class="transport"><button id="prev" aria-label="Frame anterior">−1</button><button id="play">Reproduzir</button><button id="next" aria-label="Próximo frame">+1</button></div>
+<div class="inputs">
+<label>Velocidade<select id="speed"><option>.25</option><option>.5</option><option selected>1</option><option>1.5</option><option>2</option></select></label>
+<label>Duração da cena (s)<input id="duration" type="number" min=".5" max="90" step=".1" disabled></label>
+<label>Tremor<input id="shake" type="range" min="0" max="2" step=".05" value="1"></label>
+<label>Zoom<input id="zoom" type="range" min="0.7" max="1.5" step=".05" value="1"></label>
+<label>Iluminação<input id="light" type="range" min=".25" max="2" step=".05" value="1"></label>
+</div>
+<label>Narração MP3 ou WAV <input id="narration" type="file" accept="audio/mpeg,audio/wav,.mp3,.wav"></label>
+<label class="check"><input id="captions" type="checkbox"> Mostrar legendas guia</label>
+<details><summary>Dados comerciais verificados</summary><form id="product"></form><button id="download">Baixar product.json</button></details>
+<button id="render">Renderizar cena selecionada</button>
+<p id="status" role="status"></p>
+</section>
+</main>
+<script type="module" src="engine/main.js"></script>
+</body></html>

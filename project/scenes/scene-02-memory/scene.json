@@ -1,0 +1,17 @@
+{
+  "id": "02",
+  "slug": "scene-02-memory",
+  "title": "A lembrança",
+  "startFrame": 120,
+  "frames": 150,
+  "beats": [
+    0,
+    0.4,
+    1.5,
+    3,
+    4.2,
+    5
+  ],
+  "stage": "porch",
+  "warm": 1
+}

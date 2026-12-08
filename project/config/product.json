@@ -1,0 +1,17 @@
+{
+  "nomeProduto": null,
+  "nomeLoja": null,
+  "preco": null,
+  "precoPromocional": null,
+  "versaoBluetooth": null,
+  "autonomiaFones": null,
+  "autonomiaEstojo": null,
+  "tipoCarregamento": null,
+  "tipoConexao": null,
+  "microfone": null,
+  "controlePorToque": null,
+  "cancelamentoRuido": null,
+  "resistenciaAgua": null,
+  "cor": null,
+  "chamadaParaAcao": ["SINTA CADA MOMENTO.", "GARANTA O SEU.", "LINK NA BIO."]
+}

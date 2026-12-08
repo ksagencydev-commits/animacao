@@ -1,0 +1,36 @@
+{
+  "narration": [
+    {"start":0,"end":4,"sourceStart":0,"sourceEnd":4,"text":"Esse é João. E hoje ele perdeu algo que dinheiro nenhum poderia comprar."},
+    {"start":4,"end":9,"sourceStart":4,"sourceEnd":9,"text":"Desde pequeno, ouvia a mesma música com seu avô."},
+    {"start":9,"end":13,"sourceStart":9,"sourceEnd":13,"text":"Até que seu avô partiu, deixando aquela música como sua lembrança mais preciosa."},
+    {"start":13,"end":15.7,"sourceStart":13,"sourceEnd":15.7,"text":"Mas o velho aparelho quebrou."},
+    {"start":15.7,"end":18,"sourceStart":15.7,"sourceEnd":18,"text":"João acreditou que nunca mais a ouviria."},
+    {"start":18,"end":23,"sourceStart":18,"sourceEnd":23,"text":"Dias depois, encontrou a gravação no celular."},
+    {"start":27.6,"end":32.2,"sourceStart":27.6,"sourceEnd":32.2,"text":"Com seus novos fones sem fio, apertou o play."},
+    {"start":32.2,"end":36.8,"sourceStart":32.2,"sourceEnd":36.8,"text":"Fechou os olhos... e era como se seu avô estivesse ali novamente."},
+    {"start":36.8,"end":41.2,"sourceStart":36.8,"sourceEnd":41.2,"text":"Porque algumas músicas não são apenas músicas. São pedaços da nossa vida."},
+    {"start":41.2,"end":43.0,"sourceStart":41.2,"sourceEnd":43.0,"text":"Quer sentir suas músicas de um jeito especial?"},
+    {"start":43,"end":45,"sourceStart":43,"sourceEnd":45,"text":"Garanta seus fones no link da bio."}
+  ],
+  "channels": {
+    "narration": {"file":"narration.mp3","gain":1},
+    "music": {"file":"music.wav","gain":0.53,"offset":30.1},
+    "ambience": {"file":"ambience.wav","gain":0.5,"offset":0},
+    "impacts": {"file":"impacts.wav","gain":0.65,"offset":0},
+    "transitions": {"file":"transitions.wav","gain":0.45,"offset":0},
+    "product": {"file":"product.wav","gain":0.57,"offset":0}
+  },
+  "cues": [
+    {"time":1.2,"channel":"impacts","event":"Gancho"},
+    {"time":3.65,"channel":"transitions","event":"Whoosh da pupila"},
+    {"time":9.7,"channel":"ambience","event":"Vento na varanda"},
+    {"time":13.8,"channel":"transitions","event":"Whoosh da queda"},
+    {"time":15.5,"channel":"impacts","event":"Impacto do aparelho"},
+    {"time":19.4,"channel":"product","event":"Toque na tela"},
+    {"time":24.3,"channel":"product","event":"Abertura do estojo"},
+    {"time":30.1,"channel":"product","event":"Clique do play"},
+    {"time":30.1,"channel":"music","event":"Entrada musical"},
+    {"time":34.3,"channel":"transitions","event":"Partículas"},
+    {"time":39,"channel":"transitions","event":"Formação do produto"}
+  ]
+}

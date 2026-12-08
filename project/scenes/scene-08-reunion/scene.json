@@ -1,0 +1,16 @@
+{
+  "id": "08",
+  "slug": "scene-08-reunion",
+  "title": "O reencontro",
+  "startFrame": 1020,
+  "frames": 150,
+  "beats": [
+    0,
+    1.5,
+    2.5,
+    4,
+    5
+  ],
+  "stage": "porch",
+  "warm": 0.95
+}

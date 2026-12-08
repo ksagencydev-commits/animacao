@@ -1,0 +1,16 @@
+{
+  "id": "03",
+  "slug": "scene-03-absence",
+  "title": "A ausência",
+  "startFrame": 270,
+  "frames": 120,
+  "beats": [
+    0,
+    0.7,
+    2,
+    3.2,
+    4
+  ],
+  "stage": "porch",
+  "warm": 0.36
+}
